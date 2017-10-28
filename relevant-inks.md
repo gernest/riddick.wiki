@@ -1,0 +1,1 @@
+http://sysforensics.org/2016/08/mac-alias-data-objects/
